@@ -196,4 +196,3 @@ else
     echo "Downloading ViT-B-32.pt"
     wget https://github.com/tzco/storage/releases/download/vqdiffusion/ViT-B-32.pt
 fi
-

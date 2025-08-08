@@ -1,0 +1,14 @@
+# Ignore shell scripts and text files
+*.sh
+*.txt
+*.png
+# Ignore model cache and results
+*.pth
+*.ckpt
+*.pt
+
+# Ignore results and outputs
+vqdiff_results/
+RESULT/
+OUTPUT/
+logs/
