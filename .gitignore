@@ -6,6 +6,7 @@
 *.pth
 *.ckpt
 *.pt
+*.csv
 
 # Ignore results and outputs
 vqdiff_results/
